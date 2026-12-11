@@ -1,0 +1,12 @@
+Great Vibes Regular — locally hosted font asset
+Designer: Robert Leuschke
+Version: 1.103
+Source repository: https://github.com/googlefonts/great-vibes
+Pinned upstream commit: f95eb967a3414e5accd65f4fa653c47f607654fa
+Original TTF: https://raw.githubusercontent.com/googlefonts/great-vibes/f95eb967a3414e5accd65f4fa653c47f607654fa/fonts/ttf/GreatVibes-Regular.ttf
+License source: https://raw.githubusercontent.com/googlefonts/great-vibes/f95eb967a3414e5accd65f4fa653c47f607654fa/OFL.txt
+License: SIL Open Font License 1.1; complete license in OFL-GreatVibes.txt.
+The complete TTF was converted losslessly to WOFF with fontTools.
+No glyphs were subsetted or redesigned. The internal family remains Great Vibes.
+CSS family alias in this app: Starlight Handwriting.
+WOFF SHA-256: 43feb05dbff00140b7fb123e4842c809fe20ffc2126b88d25f8961c54c30e2d2

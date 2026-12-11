@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="把喜欢的颜色与想说的话，藏进一张会发光的圣诞贺卡。">
+  <title>一封星光 · 圣诞贺卡</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/GreatVibes-Regular.woff" as="font" type="font/woff" crossorigin>
+  <script>if(/^#card(?:=|$)/.test(location.hash))document.documentElement.dataset.cardView='received';</script>
+  <link rel="stylesheet" href="./style.css?v=tree-space-1">
+  <script src="./card-particles.js?v=pure-black-stage-7" defer></script>
+  <script src="./tree-greeting.js?v=pure-black-stage-7" defer></script>
+  <script src="./magic-effects.js?v=pure-black-stage-7" defer></script>
+  <script src="./particles.js?v=pure-black-stage-7" defer></script>
+  <script src="./gesture-patterns.js?v=pure-black-stage-7" defer></script>
+  <script src="./gestures.js?v=pure-black-stage-7" defer></script>
+  <script src="./christmas-music.js?v=pure-black-stage-7" defer></script>
+  <script src="./celebration-sound.js?v=pure-black-stage-7" defer></script>
+  <script src="./share.js?v=share-card-1" defer></script>
+  <script src="./app.js?v=tree-space-1" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8l-6.5 3.9 1.8-7.3L1.6 9.5l7.5-.6Z"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4Z"/><path d="m20 1 .8 2.2L23 4l-2.2.8L20 7l-.8-2.2L17 4l2.2-.8Z"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+    <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.5 6-4m-6 7 6 4"/></symbol>
+    <symbol id="icon-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 8l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></symbol>
+    <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M10 4a2 2 0 0 1 4 0M5 17l2-3V9a5 5 0 0 1 10 0v5l2 3ZM4 18h16M10 20a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="icon-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4ZM16 8c2 2 2 6 0 8m3-11c4 4 4 10 0 14"/></symbol>
+    <symbol id="icon-muted" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4ZM17 9l5 6m0-6-5 6"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+    <symbol id="icon-back" viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M3 12h18"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-replay" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 .6 6M4 4v6h6"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.5 4.9a5.3 5.3 0 0 0-7.5 0l-1 1-1-1a5.3 5.3 0 1 0-7.5 7.5L12 21l8.5-8.6a5.3 5.3 0 0 0 0-7.5Z"/></symbol>
+    <symbol id="icon-fireworks" viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M4.9 4.9l2.8 2.8m8.6 8.6 2.8 2.8M4.9 19.1l2.8-2.8m8.6-8.6 2.8-2.8"/><path d="m12 8 1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2Z"/></symbol>
+    <symbol id="icon-hand" viewBox="0 0 24 24"><path d="M8 12V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-7a1.5 1.5 0 0 1 3 0v8-5a1.5 1.5 0 0 1 3 0v8c0 5-3 7-7 7-2 0-4-1-5-3l-4-6c-1-2 1-3 2-2l2 2"/></symbol>
+    <symbol id="icon-ribbon" viewBox="0 0 24 24"><path d="M12 2c-8 3-8 5 0 7s8 4 0 6-8 4 0 7M12 2c7 3 7 5 0 7s-7 4 0 6 7 4 0 7"/></symbol>
+    <symbol id="icon-wave" viewBox="0 0 24 24"><path d="M2 8c3-7 7 7 10 0s7 7 10 0M2 16c3-7 7 7 10 0s7 7 10 0"/></symbol>
+    <symbol id="icon-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 3 3-3M9 20l3-3 3 3M4 10l4-1-1-4M17 19l-1-4 4-1M4 14l4 1-1 4M17 5l-1 4 4 1"/></symbol>
+  </defs></svg>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="一封星光首页"><span class="brand-mark"><svg><use href="#icon-star"/></svg></span><span>一封星光<small>A LITTLE CHRISTMAS MAGIC</small></span></a>
+    <button id="sendCardButton" class="button button-primary"><svg><use href="#icon-share"/></svg><span data-send-label>送出贺卡</span></button>
+  </header>
+  <main class="workspace">
+    <div class="workspace-heading"><div><p class="eyebrow">YOUR CHRISTMAS, YOUR COLORS</p><h1>把圣诞，藏进一封星光里。</h1></div><span class="season">WINTER <span>2026</span></span></div>
+    <div class="studio-grid">
+      <section class="artwork" aria-label="圣诞树实时预览">
+        <div class="scene-viewport" id="editorViewport">
+          <canvas id="treeCanvas" role="img" aria-label="可以拖动旋转的粒子圣诞树"></canvas>
+          <div class="scene-topline"><span class="scene-label">你的圣诞小世界</span><span id="themeLabel" class="theme-tag">森林绿</span></div>
+          <div class="scene-controls">
+            <button id="spreadButton" class="glass-button" aria-pressed="false"><svg><use href="#icon-spark"/></svg><span>散成星光</span></button>
+            <button id="rotateButton" class="glass-button" aria-pressed="true"><svg><use id="rotateIcon" href="#icon-pause"/></svg><span>暂停旋转</span></button>
+          </div>
+          <p class="drag-hint">轻轻拖动，看看另一面的星光</p>
+        </div>
+        <div class="magic-dock" aria-label="体验互动效果">
+          <div class="magic-actions">
+            <button class="glass-button magic-ribbon" data-effect="ribbon"><svg><use href="#icon-ribbon"/></svg>缠上金带</button>
+            <button class="glass-button magic-melody" data-effect="melody"><svg><use href="#icon-wave"/></svg>点亮旋律</button>
+            <button class="glass-button magic-flurry" data-effect="flurry"><svg><use href="#icon-snow"/></svg>增加飘雪</button>
+            <button class="glass-button magic-fireworks" data-effect="fireworks"><svg><use href="#icon-fireworks"/></svg>放烟花</button>
+            <button class="glass-button magic-bell" data-effect="bell"><svg><use href="#icon-bell"/></svg>摇响铃铛</button>
+            <button class="glass-button magic-heart" data-effect="heart"><svg><use href="#icon-heart"/></svg>送你爱心</button>
+          </div>
+          <div class="music-control"><button class="glass-button music-toggle" data-music-toggle aria-pressed="false"><svg><use href="#icon-music"/></svg><span>播放音乐</span></button><span id="editorMusicStatus" class="music-caption" hidden role="status">祝你圣诞快乐 · 欢乐圣诞版</span></div>
+          <p id="editorEffectStatus" class="effect-status" role="status" aria-live="polite">点一下，送出一个小惊喜。</p>
+        </div>
+        <div class="letter-copy" id="editorLetter">
+          <p class="recipient" id="displayRecipient">给 亲爱的你</p>
+          <p class="message" id="displayMessage">愿这个冬天的每一份温柔，<br>都恰好落在你身上。<br>圣诞快乐。</p>
+          <p class="signature" id="displaySender">一个惦记你的人</p>
+        </div>
+        <div class="artwork-foot"><span class="tiny-star">✦</span><p>有些心意，值得慢慢点亮。</p><span class="tiny-star">✦</span></div>
+      </section>
+      <aside class="editor-panel" aria-label="贺卡定制">
+        <div class="panel-heading"><h2>装扮你的心意</h2><button id="previewButton" class="button button-quiet panel-preview"><svg><use href="#icon-star"/></svg>装扮好了去预览</button></div>
+        <fieldset class="theme-field"><legend>选一种圣诞颜色</legend><div class="theme-grid">
+          <label class="theme-option"><input type="radio" name="theme" value="forest" checked><span class="theme-tile theme-forest"><span class="mini-tree"></span><span class="theme-check">✓</span></span><span class="theme-name">森林绿</span><small>松绿与暖金</small></label>
+          <label class="theme-option"><input type="radio" name="theme" value="pink"><span class="theme-tile theme-pink"><span class="mini-tree"></span><span class="theme-check">✓</span></span><span class="theme-name">梦幻粉</span><small>玫瑰与星光</small></label>
+          <label class="theme-option"><input type="radio" name="theme" value="gold"><span class="theme-tile theme-gold"><span class="mini-tree"></span><span class="theme-check">✓</span></span><span class="theme-name">香槟金</span><small>温柔的金色</small></label>
+        </div></fieldset>
+        <div class="ambient-settings">
+          <label class="switch-row" for="ribbonInput"><span>预览金色光带<small>贺卡里，金带和圣诞树一起升起</small></span><input id="ribbonInput" type="checkbox" class="switch"></label>
+          <label class="switch-row" for="snowInput"><span>下一场大雪<small>漫天飘雪，在树下积成雪地</small></span><input id="snowInput" type="checkbox" class="switch" checked></label>
+          <label class="switch-row" for="melodyInput"><span>波浪与音符<small>从淡淡微光，随指尖渐渐亮起</small></span><input id="melodyInput" type="checkbox" class="switch" checked></label>
+          <label class="range-label" for="densityInput"><span>星光浓度</span><output id="densityValue" for="densityInput">刚刚好</output></label>
+          <input id="densityInput" type="range" min="0.65" max="1.35" step="0.05" value="1" aria-label="星光浓度">
+          <div class="range-captions"><span>疏朗</span><span>繁盛</span></div>
+        </div>
+        <div class="section-divider"><svg><use href="#icon-heart"/></svg><span>把想说的话，放进贺卡</span></div>
+        <form id="letterForm" autocomplete="off">
+          <div class="two-fields"><label for="recipientInput">送给<input id="recipientInput" name="recipient" maxlength="20" placeholder="亲爱的你" value="亲爱的你"></label><label for="senderInput">来自<input id="senderInput" name="sender" maxlength="20" placeholder="你的名字" value="一个惦记你的人"></label></div>
+          <label class="message-label" for="messageInput"><span>你的祝福</span><span id="messageCount">0 / 150</span></label>
+          <textarea id="messageInput" name="message" maxlength="150" rows="4" placeholder="写下你想说的话…">愿这个冬天的每一份温柔，
+都恰好落在你身上。
+圣诞快乐。</textarea>
+        </form>
+        <p class="local-note" id="storageNote">修改会自动保存在当前浏览器。</p>
+        <label class="motion-option"><input id="reduceMotionInput" type="checkbox"><span>减少动态效果</span></label>
+        <span class="sr-only" id="saveStatus" role="status" aria-live="polite">尚未保存</span>
+        <div class="editor-utilities">
+          <a id="visitShareLink" class="button button-quiet" href="./" target="_blank" rel="noopener">预览收礼效果</a>
+          <button class="button button-quiet export-button"><svg><use href="#icon-download"/></svg><span>保存纪念图</span></button>
+        </div>
+      </aside>
+    </div>
+    <footer class="site-footer"><span>一封星光</span><span>给这个冬天，留一点温柔。</span><span>MADE WITH A LITTLE MAGIC</span></footer>
+  </main>
+  <dialog id="previewDialog" aria-labelledby="previewTitle" data-stage="cover">
+    <div class="preview-header">
+      <button id="closePreview" class="button button-quiet"><svg><use href="#icon-back"/></svg>返回装扮</button>
+      <span class="preview-brand"><svg><use href="#icon-star"/></svg>一封星光</span>
+      <div class="preview-header-actions"><button class="button button-quiet music-toggle" data-music-toggle aria-pressed="false"><svg><use href="#icon-music"/></svg><span>播放音乐</span></button><button id="previewShareButton" class="button button-primary"><svg><use href="#icon-share"/></svg><span data-send-label>送出贺卡</span></button></div>
+    </div>
+    <div class="preview-content"><p class="eyebrow">SOMETHING SPECIAL, JUST FOR YOU</p><h2 id="previewTitle">给 亲爱的你</h2><p id="previewMusicStatus" class="music-caption preview-music-caption" hidden role="status">祝你圣诞快乐 · 欢乐圣诞版</p>
+      <div class="preview-viewport" id="previewViewport" tabindex="-1">
+        <canvas id="previewCanvas" role="img" aria-label="写有 Merry Christmas 的粒子贺卡，点击打开"></canvas>
+        <div id="wishCard" class="wish-card-wrap" hidden>
+        <section id="wishCardContent" class="wish-card" role="region" aria-label="圣诞祝福" tabindex="-1">
+          <p class="wish-eyebrow">A LITTLE WISH, JUST FOR YOU</p>
+          <div class="wish-rule" aria-hidden="true"></div>
+          <div class="wish-letter" tabindex="0" aria-label="祝福内容">
+            <p class="wish-address"><span class="wish-label">To</span><span id="wishRecipient"></span></p>
+            <p class="message" id="previewMessage"></p>
+            <p class="wish-signature"><span class="wish-label">From</span><span id="previewSender"></span></p>
+          </div>
+          <button id="wishCardClose" class="button button-quiet wish-close">收下祝福</button>
+        </section>
+        </div>
+      </div>
+      <div id="gestureLive" class="gesture-live" aria-label="手势取景与提示" hidden>
+        <div class="gesture-live-readout">
+          <div id="coverGestureGuide" class="gesture-shortcuts guide-step" aria-label="开卡手势">
+            <p><span aria-hidden="true">🖐️</span><span>张开五指，指尖朝上<br>打开这份贺卡</span></p>
+          </div>
+          <div id="openingGestureGuide" class="gesture-shortcuts guide-step" aria-label="贺卡正在展开" hidden>
+            <p><span aria-hidden="true">✨</span><span>星光正在展开，请稍候</span></p>
+          </div>
+          <div id="treeGestureGuide" class="gesture-shortcuts guide-step" aria-label="唤起圣诞树" hidden>
+            <p><span aria-hidden="true">☝️</span><span>食指朝上，左右轻摆<br>让圣诞树慢慢升起</span></p>
+          </div>
+          <div id="risingGestureGuide" class="gesture-shortcuts guide-step" aria-label="圣诞树正在升起" hidden>
+            <p><span aria-hidden="true">✨</span><span>圣诞树正在升起<br>可以松手，等星星抵达树顶</span></p>
+          </div>
+          <div id="playGestureGuide" class="gesture-shortcuts" aria-label="自由互动手势" hidden>
+            <p><span aria-hidden="true">🖐️</span><span>张掌朝上 · 烟花</span></p>
+            <p><span aria-hidden="true">👈</span><span>上下摆 · 旋律</span></p>
+            <p><span aria-hidden="true" class="palm-down-icon">🖐️</span><span>张掌朝下 · 飘雪</span></p>
+            <p><span aria-hidden="true">✊</span><span>握拳 · 铃铛</span></p>
+            <p><span aria-hidden="true">🫰</span><span>比心 · 送祝福</span></p>
+          </div>
+          <div id="receiveGestureGuide" class="gesture-shortcuts guide-step" aria-label="收下祝福提示" hidden>
+            <p><span>点击「收下祝福」，继续玩</span></p>
+          </div>
+        </div>
+        <div class="gesture-camera-column">
+          <div class="gesture-camera"><video id="gestureVideo" muted autoplay playsinline aria-label="仅用于本地手势识别的摄像头画面"></video><canvas id="gestureLandmarks" aria-hidden="true"></canvas><span id="gestureCameraLabel">摄像头准备中</span></div>
+          <div class="gesture-camera-status"><strong id="gestureLiveState" role="status" aria-live="polite">正在准备手势</strong><span id="gestureLiveHint">把手完整放进取景框</span></div>
+        </div>
+      </div>
+      <div class="opening-invitation" id="openingInvitation"><button id="openCardButton" class="button button-primary"><svg><use href="#icon-spark"/></svg>轻触，打开这份心意</button></div>
+      <div id="previewInteraction" class="preview-interaction" hidden>
+        <div class="magic-actions">
+          <button id="previewRibbon" class="glass-button magic-ribbon" data-effect="ribbon"><svg><use href="#icon-ribbon"/></svg><span>点亮圣诞树</span></button>
+          <button class="glass-button magic-fireworks" data-effect="fireworks" data-free-play hidden><svg><use href="#icon-fireworks"/></svg>放烟花</button>
+          <button class="glass-button magic-melody" data-effect="melody" data-free-play hidden><svg><use href="#icon-wave"/></svg>点亮旋律</button>
+          <button class="glass-button magic-flurry" data-effect="flurry" data-free-play hidden><svg><use href="#icon-snow"/></svg>增加飘雪</button>
+          <button class="glass-button magic-bell" data-effect="bell" data-free-play hidden><svg><use href="#icon-bell"/></svg>摇响铃铛</button>
+            <button class="glass-button magic-heart" data-effect="heart" data-free-play hidden><svg><use href="#icon-heart"/></svg>送你爱心</button>
+        </div>
+      </div>
+      <div id="previewGestureControls" class="preview-gesture-controls" hidden>
+        <div class="camera-entry"><button id="gestureToggle" class="glass-button gesture-toggle" aria-expanded="false" aria-controls="gesturePanel"><svg><use href="#icon-hand"/></svg><span>开启摄像头 · 用手势互动</span></button></div>
+        <p id="previewEffectStatus" class="effect-status" role="status" aria-live="polite">点击按钮，或开启摄像头用手势互动。</p>
+        <section id="gesturePanel" class="gesture-panel" aria-label="摄像头手势互动" hidden>
+          <div class="gesture-instructions">
+            <p id="gestureStatus" class="gesture-status" role="status" aria-live="polite" tabindex="-1">请在浏览器弹窗中允许摄像头。</p>
+            <p id="gestureProgress" class="gesture-progress" hidden></p>
+            <div id="gestureMeters" class="gesture-meters" hidden><div class="gesture-intensity"><label for="melodyIntensity">旋律光亮</label><progress id="melodyIntensity" value="0" max="100" aria-label="手势控制的旋律光亮"></progress></div><div class="gesture-intensity"><label for="snowIntensity">飘雪强度</label><progress id="snowIntensity" value="0" max="100" aria-label="手势控制的飘雪强度"></progress></div></div>
+            <p class="camera-privacy">画面仅在当前设备识别，不会上传。离开预览会关闭摄像头。</p>
+            <details class="gesture-diagnostics"><summary>查看识别状态</summary><p id="gestureDiagnosticsText">还没有开始识别。</p><p>取景小窗中的连线会跟随手部移动；若一直没有连线，请让整只手进入镜头，并靠近一些。</p></details>
+            <details id="gestureHelp" class="gesture-help" hidden><summary>摄像头没有打开？</summary><p>请查看浏览器地址栏旁的网站权限，将摄像头设为允许，再点击重试。也请检查系统是否允许当前浏览器使用摄像头。</p><p>如果提示当前窗口无法使用摄像头，可以独立打开贺卡，或把页面链接复制到 Safari、Chrome 或 Edge 中打开。</p><a id="standaloneCardLink" class="button button-quiet" href="./" target="_blank" rel="noopener">独立打开贺卡</a></details>
+            <button id="gestureStop" class="button button-quiet">关闭摄像头</button>
+          </div>
+        </section>
+      </div>
+      <div class="preview-letter" id="previewLetter" hidden><div class="preview-actions"><button id="previewSpread" class="glass-button"><svg><use href="#icon-spark"/></svg><span>散成星光</span></button><button id="replayButton" class="glass-button"><svg><use href="#icon-replay"/></svg>再打开一次</button><button class="glass-button export-button"><svg><use href="#icon-download"/></svg>保存纪念图</button></div></div>
+    </div>
+    <div id="previewToast" class="toast" role="status" aria-live="polite"></div>
+  </dialog>
+  <section id="shareError" class="share-error" aria-labelledby="shareErrorTitle" hidden>
+    <p class="eyebrow">A LITTLE CHRISTMAS MAGIC</p><h1 id="shareErrorTitle" tabindex="-1">这份星光还没送完整</h1>
+    <p>链接可能没有复制完整，请让送卡的人重新发送完整链接。</p>
+    <a id="shareErrorHome" class="button button-quiet" href="./">我也要制作</a>
+  </section>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">这张动态贺卡需要浏览器开启 JavaScript。</div></noscript>
+</body>
+</html>
