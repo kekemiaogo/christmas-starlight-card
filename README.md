@@ -2,7 +2,7 @@
 
 用粒子圣诞树、飘雪和手势，把一份祝福送给朋友。
 
-[在线体验](https://christmas-starlight-2782.huedyew32.chatgpt.site/) · [GitHub 源码](https://github.com/kekemiaogo/christmas-starlight) · [完整功能说明](docs/FEATURES.md) · [MIT 许可](LICENSE)
+[在线体验](https://christmas-starlight-2782.huedyew32.chatgpt.site/) · [GitHub 源码](https://github.com/kekemiaogo/christmas-starlight-card) · [完整功能说明](docs/FEATURES.md) · [MIT 许可](LICENSE)
 
 纯 HTML、CSS、JavaScript 静态网页，无构建步骤，无需 API Key、账号系统或数据库。页面、字体、配乐和手势识别资源均随源码提供。
 
@@ -21,8 +21,8 @@
 下载并解压仓库，或通过 Git 克隆。在项目目录运行：
 
 ```sh
-git clone https://github.com/kekemiaogo/christmas-starlight.git
-cd christmas-starlight
+git clone https://github.com/kekemiaogo/christmas-starlight-card.git
+cd christmas-starlight-card
 python3 -m http.server 8000 --directory dist
 ```
 
